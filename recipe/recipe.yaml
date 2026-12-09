@@ -1,6 +1,6 @@
 context:
   name: microsoft-kiota-authentication-azure
-  version: "1.19.0"
+  version: "1.19.1"
 
 package:
   name: ${{ name|lower }}
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/microsoft_kiota_authentication_azure-${{ version }}.tar.gz
-  sha256: 222e05fd396a18ba2ab8d40da4e7c2eccf5f8642e5e4605851b2208ae31970ec
+  sha256: 42350c3eb6a5232954c92a80c123f26cf5ea4fe4940434accfa7ac8857c704ec
 
 build:
   noarch: python
